@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nmdc-local-dev"
+version = "0.1.0"
+description = "Local dev setup for NMDC — NERSC dump fetch, MongoDB restore, and verification"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "nmdc-schema",
+    "pyyaml",
+]
+
+[tool.uv]
+dev-dependencies = []
